@@ -1,3 +1,5 @@
+import { showNavbar } from "./navbar.js";
+
 document.addEventListener('DOMContentLoaded', () => {
   router();
   window.addEventListener('hashchange', router);
@@ -13,6 +15,10 @@ const validRoutes = [
     icon: "/media/icons/art-palette-svgrepo-com.svg"
   },
   {
+    id: "portfolio",
+    icon: "/media/icons/portfolio-svgrepo-com.svg"
+  },
+  {
     id: "socials",
     icon: "/media/icons/social-youtube-svgrepo-com.svg"
   },
@@ -23,17 +29,6 @@ function validateRoute(hash, validRoutes) {
     if (r.id == hash) return true;
   }
   return false;
-}
-
-async function showNavBar() {
-  if (!document.querySelector(".top-navbar")) {
-    let topNavBar = await fetch("/pages/parts/top-navbar.html").then(r => r.text());
-    document.querySelector("header").innerHTML = topNavBar;
-  }
-  if (!document.querySelector(".bottom-navbar")) {
-    let bottomNavBar = await fetch("/pages/parts/bottom-navbar.html").then(r => r.text());
-    document.body.innerHTML += bottomNavBar;
-  }
 }
 
 async function showPage(page) {
@@ -76,7 +71,7 @@ function router() {
   const valid = validateRoute(hash, validRoutes);
 
   (async () => {
-    await showNavBar(hash, validRoutes);
+    showNavbar(hash, validRoutes);
     if (valid) {
       await showPage(hash);
     } else {
@@ -84,5 +79,10 @@ function router() {
     }
   })();
   document.querySelectorAll(".highlight-li")?.forEach(li => li.classList.remove("highlight-li"));
-  document.querySelectorAll(`[href = "/#/${hash}"`)?.forEach(e => e.querySelector(".li").classList.add("highlight-li"));
+  document.querySelectorAll(`[href = "/#/${hash}"`)?.forEach(e => {
+    e.querySelector(".li").classList.add("highlight-li");
+    if (e.nodeType == "span") {
+      e.querySelector(".li").classList.add("bottom-navbar-riseup");
+    }
+  });
 }

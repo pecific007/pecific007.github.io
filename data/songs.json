@@ -1,0 +1,100 @@
+{
+  "Ghost": [
+    {"name": "Square Hammer", "album": "Popstar (EP)"},
+    {"name": "Cirice", "album": "Meliora"},
+    {"name": "He Is", "album": "Meliora"},
+    {"name": "Marry on a Cross", "album": "Seven Inches Of Satanic Panic"},
+    {"name": "Kiss the Go-Goat", "album": "Seven Inches Of Satanic Panic"},
+    {"name": "The Future is a Foreign Land", "album": "Rite Here Rite Now soundtrack"},
+    {"name": "Lachryma", "album": "Skeletá"},
+    {"name": "Peacefield", "album": "Skeletá"},
+    {"name": "Umbra", "album": "Skeletá"},
+    {"name": "Call Me Little Sunshine", "album": "Impera"},
+    {"name": "Respite on the Spitalfields", "album": "Impera"},
+    {"name": "Kaisarion", "album": "Impera"},
+    {"name": "Life Eternal", "album": "Prequelle"},
+    {"name": "Faith", "album": "Prequelle"},
+    {"name": "Witch Image", "album": "Prequelle"},
+    {"name": "It's a Sin", "album": "Prequelle"},
+    {"name": "Dance Macabre", "album": "Prequelle"},
+    {"name": "Crucified", "album": "If you have Ghost (EP)"}
+  ],
+  "Slipknot": [
+    {"name": "Spit It Out", "album": "Slipknot"},
+    {"name": "Scissors", "album": "Slipknot"},
+    {"name": "(Sic)", "album": "Slipknot"},
+    {"name": "Eyeless", "album": "Slipknot"},
+    {"name": "The Heretic Anthem", "album": "Iowa"},
+    {"name": "My Plague", "album": "Iowa"},
+    {"name": "People = Shit", "album": "Iowa"},
+    {"name": "Disasterpiece", "album": "Iowa"},
+    {"name": "Everything Ends", "album": "Iowa"},
+    {"name": "Psychosocial", "album": "All Hope Is Gone"},
+    {"name": "Dead Memories", "album": "All Hope Is Gone"},
+    {"name": "Sulfur", "album": "All Hope is Gone"},
+    {"name": "The Blister Exists", "album": "Vol. 3: (The Subliminal Verses)"},
+    {"name": "Vermilion", "album": "Vol. 3: (The Subliminal Verses)"},
+    {"name": "Vermilion Pt. 2", "album": "Vol. 3: (The Subliminal Verses)"},
+    {"name": "Unsainted", "album": "We Are Not Your Kind"}
+  ],
+  "Breaking Benjamin": [
+    {"name": "The Diary of Jane", "album": "Phobia"},
+    {"name": "So Cold", "album": "We Are Not Alone"},
+    {"name": "I Will Not Bow", "album": "Dear Agony"},
+    {"name": "Angels Fall", "album": "Dark Before Dawn"}
+  ],
+  "System of A Down": [
+    {"name": "Chop Suey!", "album": "Toxicity"},
+    {"name": "Toxicity", "album": "Toxicity"},
+    {"name": "Aerials", "album": "Toxicity"},
+    {"name": "B.Y.O.B.", "album": "Mezmerize"},
+    {"name": "Sugar", "album": "System of A Down"},
+    {"name": "I-E-A-I-A-I-O", "album": "Steal This Album!"},
+    {"name": "Hypnotize", "album": "Hypnotize"}
+  ],
+  "Nightwish": [
+    {"name": "Ghost River", "album": "Imaginaerum"},
+    {"name": "Story Time", "album": "Imaginaerum"},
+    {"name": "I Want My Tears Back", "album": "Imaginaerum"},
+    {"name": "Ghost Love Score", "album": "Once"},
+    {"name": "Nemo", "album": "Once"},
+    {"name": "The Siren", "album": "Once"},
+    {"name": "She Is My Sin", "album": "Wishmaster"},
+    {"name": "Shudder Before the Beautiful", "album": "Endless Forms Most Beautiful"},
+    {"name": "Endless Forms Most Beautiful", "album": "Endless Forms Most Beautiful"}
+  ],
+  "Queen": [{"name": "Bohemian Rhapsody", "album": "A Night at the Opera"}],
+  "Rob Zombie": [{"name": "Dragula", "album": "Hellbilly Deluxe"}],
+  "Evanescence": [{"name": "Bring Me to Life", "album": "Fallen"}],
+  "Bullet For My Valentine": [
+    {"name": "Tears Don't Fall", "album": "The Poison"},
+    {"name": "Tears Don't Fall, Pt. 2", "album": "Temper Temper"}
+  ],
+  "Blink-182": [
+    {"name": "Always", "album": "Blink-182"},
+    {"name": "I Miss You", "album": "Blink-182"}
+  ],
+  "Avenged Sevenfold": [
+    {"name": "Unholy Confessions", "album": "Waking The Fallen"},
+    {"name": "A Little Piece of Heaven", "album": "Avenged Sevenfold"},
+    {"name": "Nightmare", "album": "Nightmare"},
+    {"name": "Buried Alive", "album": "Nightmare"},
+    {"name": "Afterlife", "album": "Avenged Sevenfold"},
+    {"name": "Hail to the King", "album": "Hail to the King"}
+  ],
+  "Linkin Park": [
+    {"name":"Numb", "album": "Meteora"},
+    {"name":"Faint", "album": "Meteora"},
+    {"name":"Papercut", "album": "Hybrid Theory"},
+    {"name":"In the End", "album": "Hybrid Theory"},
+    {"name":"What I've Done", "album": "Minutes to Midnight"},
+    {"name":"Two Faced", "album": "From Zero"}
+  ],
+  "Rammstein": [
+    {"name":"Du Hast", "album": "Sehnsucht"},
+    {"name":"Deutschland", "album": "Rammstein"},
+    {"name":"Sonne", "album": "Mutter"},
+    {"name":"Ich Will", "album": "Mutter"},
+    {"name":"Angst", "album": "Zeit"}
+  ]
+}

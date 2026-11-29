@@ -1,14 +1,6 @@
 /*color palette: https://colorhunt.co/palette/27374d526d829db2bfdde6ed*/
 :root {
-  /*--blueViolet: #718bfc;
-  --purpwhite: #ffe5ff;*/
-  /*--violet: #8a2ce2;
-  --blueViolet: #6650ed;*/
-  /*--blue: #9DB2BF;
-  --purpwhite: #DDE6ED;
-  --blueViolet: #27374D;
-  --ltblack: #1c1b22;
-  --max-width: 20000px;*/
+  /*--max-width: 20000px;*/
   --min-width: fit-content;
   --bottom-navbar-height: calc(3em, 10px);
 
@@ -18,9 +10,6 @@
   --color-600   : #526D82;
   --color-300   : #9DB2BF;
   --color-accent: #DDE6ED;
-
-  --color-old-primary  : #6650ed;
-  --color-old-secondary: #ffe5ff;
 }
 
 html {
@@ -157,11 +146,7 @@ a {
     border-bottom-right-radius: 50%;
   }
 
-  .li:hover {
-    opacity: 0.6;
-  }
-
-  .highlight-li {
+  .li:hover, .highlight-li {
     background-color: var(--color-300);
   }
 

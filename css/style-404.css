@@ -28,5 +28,5 @@ html, body {
     color: var(--blueViolet);
 }
 .back-link:visited {
-    color: var(--purpwhite);
+    color: var(--color-accent);
 }

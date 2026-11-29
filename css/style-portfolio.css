@@ -1,3 +1,16 @@
+:root {
+    --color-term-bg: #050514;
+    --color-term-border: #9ab3fc;
+    --color-term-cmd: #50926b;
+    --color-term-prompt: #7ac4cc;
+    --term-border-radius: 10px;
+}
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
 .term {
     max-width: 95vw;
     border: 2px solid #9ab3fc;
@@ -12,7 +25,7 @@
     padding: 0;
     font-family: monospace;
     color: #FFFFFF;
-    font-size: 13px;
+    font-size: 8px;
     text-align: left;
 }
 .term-title {
@@ -28,8 +41,11 @@
 .command {
     color: #50926b;
 }
-@media screen and (width > 800) {
+@media screen and (width > 700px) {
+    .term {
+        width: fit-content;
+    }
     .term-main {
-        font-size: 1em;
+        font-size: 15px;
     }
 }
