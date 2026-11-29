@@ -53,10 +53,9 @@
 .sub-block {
     color: var(--color-fff);
     background-color: oklch(from var(--color-300) l c h / .2);
-    /*box-shadow: inset 0 -2px 5px  var(--color-300);*/
     border-bottom: 1px solid var(--color-300);
     border-top: 1px solid var(--color-fff);
-    border-radius: var(--term-border-radius);
+    border-radius: 10px;
     padding-inline: 15px;
     margin-top: .5em;
     padding-block: 10px;
