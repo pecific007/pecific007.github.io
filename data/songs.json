@@ -29,8 +29,8 @@
     {"name": "People = Shit", "album": "Iowa"},
     {"name": "Disasterpiece", "album": "Iowa"},
     {"name": "Everything Ends", "album": "Iowa"},
-    {"name": "Psychosocial", "album": "All Hope Is Gone"},
-    {"name": "Dead Memories", "album": "All Hope Is Gone"},
+    {"name": "Psychosocial", "album": "All Hope is Gone"},
+    {"name": "Dead Memories", "album": "All Hope is Gone"},
     {"name": "Sulfur", "album": "All Hope is Gone"},
     {"name": "The Blister Exists", "album": "Vol. 3: (The Subliminal Verses)"},
     {"name": "Vermilion", "album": "Vol. 3: (The Subliminal Verses)"},
@@ -69,6 +69,22 @@
   "Bullet For My Valentine": [
     {"name": "Tears Don't Fall", "album": "The Poison"},
     {"name": "Tears Don't Fall, Pt. 2", "album": "Temper Temper"}
+  ],
+  "Sleep Token": [
+    {"name": "The Summoning", "album":"Take Me Back to Eden"},
+    {"name": "Take Me Back to Eden", "album":"Take Me Back to Eden"},
+    {"name": "Aqua Regia", "album":"Take Me Back to Eden"},
+    {"name": "Vore", "album":"Take Me Back to Eden"},
+    {"name": "Chokehold", "album":"Take Me Back to Eden"},
+    {"name": "Granite", "album":"Take Me Back to Eden"},
+    {"name": "Caramel", "album":"Even in Arcadia"},
+    {"name": "Emergence", "album":"Even in Arcadia"},
+    {"name": "Gethsemane", "album":"Even in Arcadia"},
+    {"name": "Blood Sport", "album":"Sundowning"},
+    {"name": "Jaws", "album":"-"},
+    {"name": "The Offering", "album":"Sundowning"},
+    {"name": "Hypnosis", "album":"This Place Will Become Your Tomb"},
+    {"name": "Alkaline", "album":"This Place Will Become Your Tomb"}
   ],
   "Blink-182": [
     {"name": "Always", "album": "Blink-182"},
