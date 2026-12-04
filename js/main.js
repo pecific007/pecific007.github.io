@@ -15,10 +15,6 @@ const validRoutes = [
     icon: "/media/icons/art-palette-svgrepo-com.svg"
   },
   {
-    id: "portfolio",
-    icon: "/media/icons/portfolio-svgrepo-com.svg"
-  },
-  {
     id: "socials",
     icon: "/media/icons/social-youtube-svgrepo-com.svg"
   },

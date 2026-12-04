@@ -52,6 +52,7 @@ body {
     justify-content: center;
     align-items: center;
     background-color: oklch(from var(--color-000) l c h / .6);
+    backdrop-filter: blur(2px);
     img {
         height: 70dvh;
         box-shadow: 0 0 500px var(--color-300);
